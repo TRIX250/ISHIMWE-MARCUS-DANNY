@@ -1,0 +1,10 @@
+Creating a new Next.js app in /home/trick/Desktop/Project/ISHIMWE DANNY MARCUS/ai-pdf-studio.
+
+Using npm.
+
+Initializing project with template: app-tw 
+
+Skipping git initialization.
+
+Success! Created ai-pdf-studio at /home/trick/Desktop/Project/ISHIMWE DANNY MARCUS/ai-pdf-studio
+
